@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Light</title>
+</head>
+<body>
+    <h2>Traffic Light System</h2>
+
+    <script>
+        let color = prompt("Enter traffic light color:");
+
+        if (color.toLowerCase() === "red") {
+            alert("STOP!");
+        }
+        else if (color.toLowerCase() === "yellow") {
+            alert("GET READY!");
+        }
+        else if (color.toLowerCase() === "green") {
+            alert("GO!");
+        }
+        else {
+            alert("Invalid Traffic Light Color.");
+        }
+    </script>
+</body>
+</html>
